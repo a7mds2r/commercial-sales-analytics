@@ -1,0 +1,7 @@
+﻿band_key,band_label,lower_bound,upper_bound,is_lower_inclusive,is_upper_inclusive,rationale
+none,No discount (0%),0.0,0.0,True,True,Undiscounted lines: the reference group
+low,Low (0-10%),0.0,0.1,False,True,Contains the 10% level only
+medium,Medium (11-20%),0.1,0.2,False,True,Contains the 15% and 20% levels
+high,High (21-30%),0.2,0.3,False,True,Contains the 30% level
+very_high,Very high (31-50%),0.3,0.5,False,True,"Contains the 32%, 40% and 45% levels"
+extreme,Extreme (>50%),0.5,1.0,False,True,"Contains the 50%, 60%, 70% and 80% levels"

@@ -1,0 +1,37 @@
+table dim_product
+	lineageTag: edd92f12-eeae-46c4-95d6-69625a86af2f
+
+	column product_id
+		dataType: string
+		lineageTag: 74470bc5-291f-4467-b8ae-a18c8fbc704c
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column product_name
+		dataType: string
+		lineageTag: 8d4d0449-b1b3-4225-8e89-61d7d167cfd5
+		summarizeBy: none
+		sourceColumn: product_name
+
+	column category
+		dataType: string
+		lineageTag: 9bfb7f11-4535-41c4-b439-595ee7f3a6eb
+		summarizeBy: none
+		sourceColumn: category
+
+	column sub_category
+		dataType: string
+		lineageTag: 6907cac2-548f-4485-bb68-0e2a69e0434a
+		summarizeBy: none
+		sourceColumn: sub_category
+
+	partition dim_product = m
+		mode: import
+		source =
+				let Source = Csv.Document(File.Contents("C:\Users\a7mds\OneDrive - Mansoura University - Main\Desktop\commercial-sales-analytics\data\exports\powerbi\dim_product.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"product_id", type text}, {"product_name", type text}, {"category", type text}, {"sub_category", type text}}, "en-US")
+				in Types
+
+	annotation PBI_ResultType = Table
+

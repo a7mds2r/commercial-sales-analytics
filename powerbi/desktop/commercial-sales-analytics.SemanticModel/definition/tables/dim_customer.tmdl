@@ -1,0 +1,55 @@
+table dim_customer
+	lineageTag: 8a95c5a7-54c7-47a5-bbec-ad4b175d22c0
+
+	column customer_id
+		dataType: string
+		lineageTag: f815476a-755a-46a9-8aa0-820206a10b56
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column customer_name
+		dataType: string
+		lineageTag: 39359165-a764-472d-a6f5-cb25baca2ac5
+		summarizeBy: none
+		sourceColumn: customer_name
+
+	column segment
+		dataType: string
+		lineageTag: e2d5c028-5d06-4fd2-b14d-c103a6029d92
+		summarizeBy: none
+		sourceColumn: segment
+
+	column first_order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8d2e07f9-4073-4616-9509-2b2a194f4cb4
+		summarizeBy: none
+		sourceColumn: first_order_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: fb8a8282-c57f-4d0f-ba1b-02c5313958f5
+		summarizeBy: none
+		sourceColumn: last_order_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column lifetime_orders
+		dataType: int64
+		lineageTag: bb20ca48-cae5-4790-ab8e-05377aacded0
+		summarizeBy: none
+		sourceColumn: lifetime_orders
+
+	partition dim_customer = m
+		mode: import
+		source =
+				let Source = Csv.Document(File.Contents("C:\Users\a7mds\OneDrive - Mansoura University - Main\Desktop\commercial-sales-analytics\data\exports\powerbi\dim_customer.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"customer_id", type text}, {"customer_name", type text}, {"segment", type text}, {"first_order_date", type date}, {"last_order_date", type date}, {"lifetime_orders", Int64.Type}}, "en-US")
+				in Types
+
+	annotation PBI_ResultType = Table
+

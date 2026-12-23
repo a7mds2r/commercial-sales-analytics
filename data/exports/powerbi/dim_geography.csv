@@ -1,0 +1,633 @@
+﻿geo_key,geo_id,country,region,state,city,postal_code
+Arlington Heights|Illinois|60004,1,United States,Central,Illinois,Arlington Heights,60004
+Aurora|Illinois|60505,2,United States,Central,Illinois,Aurora,60505
+Bloomington|Illinois|61701,3,United States,Central,Illinois,Bloomington,61701
+Bolingbrook|Illinois|60440,4,United States,Central,Illinois,Bolingbrook,60440
+Buffalo Grove|Illinois|60089,5,United States,Central,Illinois,Buffalo Grove,60089
+Carol Stream|Illinois|60188,6,United States,Central,Illinois,Carol Stream,60188
+Champaign|Illinois|61821,7,United States,Central,Illinois,Champaign,61821
+Chicago|Illinois|60610,8,United States,Central,Illinois,Chicago,60610
+Chicago|Illinois|60623,9,United States,Central,Illinois,Chicago,60623
+Chicago|Illinois|60653,10,United States,Central,Illinois,Chicago,60653
+Danville|Illinois|61832,11,United States,Central,Illinois,Danville,61832
+Decatur|Illinois|62521,12,United States,Central,Illinois,Decatur,62521
+Des Plaines|Illinois|60016,13,United States,Central,Illinois,Des Plaines,60016
+Elmhurst|Illinois|60126,14,United States,Central,Illinois,Elmhurst,60126
+Evanston|Illinois|60201,15,United States,Central,Illinois,Evanston,60201
+Frankfort|Illinois|60423,16,United States,Central,Illinois,Frankfort,60423
+Freeport|Illinois|61032,17,United States,Central,Illinois,Freeport,61032
+Glenview|Illinois|60025,18,United States,Central,Illinois,Glenview,60025
+Highland Park|Illinois|60035,19,United States,Central,Illinois,Highland Park,60035
+Naperville|Illinois|60540,20,United States,Central,Illinois,Naperville,60540
+Normal|Illinois|61761,21,United States,Central,Illinois,Normal,61761
+Oak Park|Illinois|60302,22,United States,Central,Illinois,Oak Park,60302
+Orland Park|Illinois|60462,23,United States,Central,Illinois,Orland Park,60462
+Oswego|Illinois|60543,24,United States,Central,Illinois,Oswego,60543
+Palatine|Illinois|60067,25,United States,Central,Illinois,Palatine,60067
+Park Ridge|Illinois|60068,26,United States,Central,Illinois,Park Ridge,60068
+Peoria|Illinois|61604,27,United States,Central,Illinois,Peoria,61604
+Quincy|Illinois|62301,28,United States,Central,Illinois,Quincy,62301
+Rockford|Illinois|61107,29,United States,Central,Illinois,Rockford,61107
+Romeoville|Illinois|60441,30,United States,Central,Illinois,Romeoville,60441
+Saint Charles|Illinois|60174,31,United States,Central,Illinois,Saint Charles,60174
+Skokie|Illinois|60076,32,United States,Central,Illinois,Skokie,60076
+Tinley Park|Illinois|60477,33,United States,Central,Illinois,Tinley Park,60477
+Wheeling|Illinois|60090,34,United States,Central,Illinois,Wheeling,60090
+Woodstock|Illinois|60098,35,United States,Central,Illinois,Woodstock,60098
+Bloomington|Indiana|47401,36,United States,Central,Indiana,Bloomington,47401
+Columbus|Indiana|47201,37,United States,Central,Indiana,Columbus,47201
+Elkhart|Indiana|46514,38,United States,Central,Indiana,Elkhart,46514
+Greenwood|Indiana|46142,39,United States,Central,Indiana,Greenwood,46142
+Indianapolis|Indiana|46203,40,United States,Central,Indiana,Indianapolis,46203
+La Porte|Indiana|46350,41,United States,Central,Indiana,La Porte,46350
+Lafayette|Indiana|47905,42,United States,Central,Indiana,Lafayette,47905
+Lawrence|Indiana|46226,43,United States,Central,Indiana,Lawrence,46226
+Mishawaka|Indiana|46544,44,United States,Central,Indiana,Mishawaka,46544
+New Albany|Indiana|47150,45,United States,Central,Indiana,New Albany,47150
+New Castle|Indiana|47362,46,United States,Central,Indiana,New Castle,47362
+Noblesville|Indiana|46060,47,United States,Central,Indiana,Noblesville,46060
+Portage|Indiana|46368,48,United States,Central,Indiana,Portage,46368
+Richmond|Indiana|47374,49,United States,Central,Indiana,Richmond,47374
+South Bend|Indiana|46614,50,United States,Central,Indiana,South Bend,46614
+Burlington|Iowa|52601,51,United States,Central,Iowa,Burlington,52601
+Cedar Rapids|Iowa|52402,52,United States,Central,Iowa,Cedar Rapids,52402
+Des Moines|Iowa|50315,53,United States,Central,Iowa,Des Moines,50315
+Dubuque|Iowa|52001,54,United States,Central,Iowa,Dubuque,52001
+Iowa City|Iowa|52240,55,United States,Central,Iowa,Iowa City,52240
+Marion|Iowa|52302,56,United States,Central,Iowa,Marion,52302
+Urbandale|Iowa|50322,57,United States,Central,Iowa,Urbandale,50322
+Waterloo|Iowa|50701,58,United States,Central,Iowa,Waterloo,50701
+Garden City|Kansas|67846,59,United States,Central,Kansas,Garden City,67846
+Manhattan|Kansas|66502,60,United States,Central,Kansas,Manhattan,66502
+Olathe|Kansas|66062,61,United States,Central,Kansas,Olathe,66062
+Overland Park|Kansas|66212,62,United States,Central,Kansas,Overland Park,66212
+Wichita|Kansas|67212,63,United States,Central,Kansas,Wichita,67212
+Ann Arbor|Michigan|48104,64,United States,Central,Michigan,Ann Arbor,48104
+Canton|Michigan|48187,65,United States,Central,Michigan,Canton,48187
+Dearborn|Michigan|48126,66,United States,Central,Michigan,Dearborn,48126
+Dearborn Heights|Michigan|48127,67,United States,Central,Michigan,Dearborn Heights,48127
+Detroit|Michigan|48205,68,United States,Central,Michigan,Detroit,48205
+Detroit|Michigan|48227,69,United States,Central,Michigan,Detroit,48227
+Detroit|Michigan|48234,70,United States,Central,Michigan,Detroit,48234
+Grand Rapids|Michigan|49505,71,United States,Central,Michigan,Grand Rapids,49505
+Holland|Michigan|49423,72,United States,Central,Michigan,Holland,49423
+Jackson|Michigan|49201,73,United States,Central,Michigan,Jackson,49201
+Lansing|Michigan|48911,74,United States,Central,Michigan,Lansing,48911
+Lincoln Park|Michigan|48146,75,United States,Central,Michigan,Lincoln Park,48146
+Midland|Michigan|48640,76,United States,Central,Michigan,Midland,48640
+Mount Pleasant|Michigan|48858,77,United States,Central,Michigan,Mount Pleasant,48858
+Oak Park|Michigan|48237,78,United States,Central,Michigan,Oak Park,48237
+Rochester Hills|Michigan|48307,79,United States,Central,Michigan,Rochester Hills,48307
+Roseville|Michigan|48066,80,United States,Central,Michigan,Roseville,48066
+Royal Oak|Michigan|48073,81,United States,Central,Michigan,Royal Oak,48073
+Saginaw|Michigan|48601,82,United States,Central,Michigan,Saginaw,48601
+Sterling Heights|Michigan|48310,83,United States,Central,Michigan,Sterling Heights,48310
+Taylor|Michigan|48180,84,United States,Central,Michigan,Taylor,48180
+Trenton|Michigan|48183,85,United States,Central,Michigan,Trenton,48183
+Westland|Michigan|48185,86,United States,Central,Michigan,Westland,48185
+Apple Valley|Minnesota|55124,87,United States,Central,Minnesota,Apple Valley,55124
+Coon Rapids|Minnesota|55433,88,United States,Central,Minnesota,Coon Rapids,55433
+Cottage Grove|Minnesota|55016,89,United States,Central,Minnesota,Cottage Grove,55016
+Eagan|Minnesota|55122,90,United States,Central,Minnesota,Eagan,55122
+Lakeville|Minnesota|55044,91,United States,Central,Minnesota,Lakeville,55044
+Maple Grove|Minnesota|55369,92,United States,Central,Minnesota,Maple Grove,55369
+Minneapolis|Minnesota|55407,93,United States,Central,Minnesota,Minneapolis,55407
+Moorhead|Minnesota|56560,94,United States,Central,Minnesota,Moorhead,56560
+Rochester|Minnesota|55901,95,United States,Central,Minnesota,Rochester,55901
+Roseville|Minnesota|55113,96,United States,Central,Minnesota,Roseville,55113
+Saint Cloud|Minnesota|56301,97,United States,Central,Minnesota,Saint Cloud,56301
+Saint Paul|Minnesota|55106,98,United States,Central,Minnesota,Saint Paul,55106
+Woodbury|Minnesota|55125,99,United States,Central,Minnesota,Woodbury,55125
+Columbia|Missouri|65203,100,United States,Central,Missouri,Columbia,65203
+Gladstone|Missouri|64118,101,United States,Central,Missouri,Gladstone,64118
+Independence|Missouri|64055,102,United States,Central,Missouri,Independence,64055
+Jefferson City|Missouri|65109,103,United States,Central,Missouri,Jefferson City,65109
+Kirkwood|Missouri|63122,104,United States,Central,Missouri,Kirkwood,63122
+Saint Charles|Missouri|63301,105,United States,Central,Missouri,Saint Charles,63301
+Saint Louis|Missouri|63116,106,United States,Central,Missouri,Saint Louis,63116
+Saint Peters|Missouri|63376,107,United States,Central,Missouri,Saint Peters,63376
+Springfield|Missouri|65807,108,United States,Central,Missouri,Springfield,65807
+Fremont|Nebraska|68025,109,United States,Central,Nebraska,Fremont,68025
+Grand Island|Nebraska|68801,110,United States,Central,Nebraska,Grand Island,68801
+Norfolk|Nebraska|68701,111,United States,Central,Nebraska,Norfolk,68701
+Omaha|Nebraska|68104,112,United States,Central,Nebraska,Omaha,68104
+Fargo|North Dakota|58103,113,United States,Central,North Dakota,Fargo,58103
+Broken Arrow|Oklahoma|74012,114,United States,Central,Oklahoma,Broken Arrow,74012
+Edmond|Oklahoma|73034,115,United States,Central,Oklahoma,Edmond,73034
+Lawton|Oklahoma|73505,116,United States,Central,Oklahoma,Lawton,73505
+Muskogee|Oklahoma|74403,117,United States,Central,Oklahoma,Muskogee,74403
+Norman|Oklahoma|73071,118,United States,Central,Oklahoma,Norman,73071
+Oklahoma City|Oklahoma|73120,119,United States,Central,Oklahoma,Oklahoma City,73120
+Tulsa|Oklahoma|74133,120,United States,Central,Oklahoma,Tulsa,74133
+Aberdeen|South Dakota|57401,121,United States,Central,South Dakota,Aberdeen,57401
+Rapid City|South Dakota|57701,122,United States,Central,South Dakota,Rapid City,57701
+Sioux Falls|South Dakota|57103,123,United States,Central,South Dakota,Sioux Falls,57103
+Abilene|Texas|79605,124,United States,Central,Texas,Abilene,79605
+Allen|Texas|75002,125,United States,Central,Texas,Allen,75002
+Amarillo|Texas|79109,126,United States,Central,Texas,Amarillo,79109
+Arlington|Texas|76017,127,United States,Central,Texas,Arlington,76017
+Austin|Texas|78745,128,United States,Central,Texas,Austin,78745
+Baytown|Texas|77520,129,United States,Central,Texas,Baytown,77520
+Beaumont|Texas|77705,130,United States,Central,Texas,Beaumont,77705
+Bedford|Texas|76021,131,United States,Central,Texas,Bedford,76021
+Brownsville|Texas|78521,132,United States,Central,Texas,Brownsville,78521
+Bryan|Texas|77803,133,United States,Central,Texas,Bryan,77803
+Carrollton|Texas|75007,134,United States,Central,Texas,Carrollton,75007
+Cedar Hill|Texas|75104,135,United States,Central,Texas,Cedar Hill,75104
+College Station|Texas|77840,136,United States,Central,Texas,College Station,77840
+Conroe|Texas|77301,137,United States,Central,Texas,Conroe,77301
+Coppell|Texas|75019,138,United States,Central,Texas,Coppell,75019
+Corpus Christi|Texas|78415,139,United States,Central,Texas,Corpus Christi,78415
+Dallas|Texas|75081,140,United States,Central,Texas,Dallas,75081
+Dallas|Texas|75217,141,United States,Central,Texas,Dallas,75217
+Dallas|Texas|75220,142,United States,Central,Texas,Dallas,75220
+Deer Park|Texas|77536,143,United States,Central,Texas,Deer Park,77536
+Edinburg|Texas|78539,144,United States,Central,Texas,Edinburg,78539
+El Paso|Texas|79907,145,United States,Central,Texas,El Paso,79907
+Fort Worth|Texas|76106,146,United States,Central,Texas,Fort Worth,76106
+Frisco|Texas|75034,147,United States,Central,Texas,Frisco,75034
+Garland|Texas|75043,148,United States,Central,Texas,Garland,75043
+Grand Prairie|Texas|75051,149,United States,Central,Texas,Grand Prairie,75051
+Grapevine|Texas|76051,150,United States,Central,Texas,Grapevine,76051
+Haltom City|Texas|76117,151,United States,Central,Texas,Haltom City,76117
+Harlingen|Texas|78550,152,United States,Central,Texas,Harlingen,78550
+Houston|Texas|77036,153,United States,Central,Texas,Houston,77036
+Houston|Texas|77041,154,United States,Central,Texas,Houston,77041
+Houston|Texas|77070,155,United States,Central,Texas,Houston,77070
+Houston|Texas|77095,156,United States,Central,Texas,Houston,77095
+Huntsville|Texas|77340,157,United States,Central,Texas,Huntsville,77340
+Irving|Texas|75061,158,United States,Central,Texas,Irving,75061
+Keller|Texas|76248,159,United States,Central,Texas,Keller,76248
+La Porte|Texas|77571,160,United States,Central,Texas,La Porte,77571
+Laredo|Texas|78041,161,United States,Central,Texas,Laredo,78041
+League City|Texas|77573,162,United States,Central,Texas,League City,77573
+Lubbock|Texas|79424,163,United States,Central,Texas,Lubbock,79424
+Mansfield|Texas|76063,164,United States,Central,Texas,Mansfield,76063
+Mcallen|Texas|78501,165,United States,Central,Texas,Mcallen,78501
+Mesquite|Texas|75150,166,United States,Central,Texas,Mesquite,75150
+Missouri City|Texas|77489,167,United States,Central,Texas,Missouri City,77489
+Odessa|Texas|79762,168,United States,Central,Texas,Odessa,79762
+Pasadena|Texas|77506,169,United States,Central,Texas,Pasadena,77506
+Pearland|Texas|77581,170,United States,Central,Texas,Pearland,77581
+Pharr|Texas|78577,171,United States,Central,Texas,Pharr,78577
+Plano|Texas|75023,172,United States,Central,Texas,Plano,75023
+Port Arthur|Texas|77642,173,United States,Central,Texas,Port Arthur,77642
+Richardson|Texas|75080,174,United States,Central,Texas,Richardson,75080
+Round Rock|Texas|78664,175,United States,Central,Texas,Round Rock,78664
+San Angelo|Texas|76903,176,United States,Central,Texas,San Angelo,76903
+San Antonio|Texas|78207,177,United States,Central,Texas,San Antonio,78207
+San Marcos|Texas|78666,178,United States,Central,Texas,San Marcos,78666
+Texas City|Texas|77590,179,United States,Central,Texas,Texas City,77590
+The Colony|Texas|75056,180,United States,Central,Texas,The Colony,75056
+Tyler|Texas|75701,181,United States,Central,Texas,Tyler,75701
+Waco|Texas|76706,182,United States,Central,Texas,Waco,76706
+Appleton|Wisconsin|54915,183,United States,Central,Wisconsin,Appleton,54915
+Eau Claire|Wisconsin|54703,184,United States,Central,Wisconsin,Eau Claire,54703
+Franklin|Wisconsin|53132,185,United States,Central,Wisconsin,Franklin,53132
+Green Bay|Wisconsin|54302,186,United States,Central,Wisconsin,Green Bay,54302
+Kenosha|Wisconsin|53142,187,United States,Central,Wisconsin,Kenosha,53142
+La Crosse|Wisconsin|54601,188,United States,Central,Wisconsin,La Crosse,54601
+Madison|Wisconsin|53711,189,United States,Central,Wisconsin,Madison,53711
+Milwaukee|Wisconsin|53209,190,United States,Central,Wisconsin,Milwaukee,53209
+Sheboygan|Wisconsin|53081,191,United States,Central,Wisconsin,Sheboygan,53081
+Superior|Wisconsin|54880,192,United States,Central,Wisconsin,Superior,54880
+Waukesha|Wisconsin|53186,193,United States,Central,Wisconsin,Waukesha,53186
+Wausau|Wisconsin|54401,194,United States,Central,Wisconsin,Wausau,54401
+West Allis|Wisconsin|53214,195,United States,Central,Wisconsin,West Allis,53214
+Bristol|Connecticut|06010,196,United States,East,Connecticut,Bristol,06010
+Danbury|Connecticut|06810,197,United States,East,Connecticut,Danbury,06810
+Fairfield|Connecticut|06824,198,United States,East,Connecticut,Fairfield,06824
+Manchester|Connecticut|06040,199,United States,East,Connecticut,Manchester,06040
+Meriden|Connecticut|06450,200,United States,East,Connecticut,Meriden,06450
+Middletown|Connecticut|06457,201,United States,East,Connecticut,Middletown,06457
+Milford|Connecticut|06460,202,United States,East,Connecticut,Milford,06460
+Norwich|Connecticut|06360,203,United States,East,Connecticut,Norwich,06360
+Shelton|Connecticut|06484,204,United States,East,Connecticut,Shelton,06484
+Waterbury|Connecticut|06708,205,United States,East,Connecticut,Waterbury,06708
+Dover|Delaware|19901,206,United States,East,Delaware,Dover,19901
+Newark|Delaware|19711,207,United States,East,Delaware,Newark,19711
+Wilmington|Delaware|19805,208,United States,East,Delaware,Wilmington,19805
+Washington|District of Columbia|20016,209,United States,East,District of Columbia,Washington,20016
+Bangor|Maine|04401,210,United States,East,Maine,Bangor,04401
+Lewiston|Maine|04240,211,United States,East,Maine,Lewiston,04240
+Baltimore|Maryland|21215,212,United States,East,Maryland,Baltimore,21215
+Clinton|Maryland|20735,213,United States,East,Maryland,Clinton,20735
+Columbia|Maryland|21044,214,United States,East,Maryland,Columbia,21044
+Gaithersburg|Maryland|20877,215,United States,East,Maryland,Gaithersburg,20877
+Hagerstown|Maryland|21740,216,United States,East,Maryland,Hagerstown,21740
+Laurel|Maryland|20707,217,United States,East,Maryland,Laurel,20707
+Rockville|Maryland|20852,218,United States,East,Maryland,Rockville,20852
+Andover|Massachusetts|01810,219,United States,East,Massachusetts,Andover,01810
+Beverly|Massachusetts|01915,220,United States,East,Massachusetts,Beverly,01915
+Cambridge|Massachusetts|02138,221,United States,East,Massachusetts,Cambridge,02138
+Everett|Massachusetts|02149,222,United States,East,Massachusetts,Everett,02149
+Franklin|Massachusetts|02038,223,United States,East,Massachusetts,Franklin,02038
+Holyoke|Massachusetts|01040,224,United States,East,Massachusetts,Holyoke,01040
+Lawrence|Massachusetts|01841,225,United States,East,Massachusetts,Lawrence,01841
+Leominster|Massachusetts|01453,226,United States,East,Massachusetts,Leominster,01453
+Lowell|Massachusetts|01852,227,United States,East,Massachusetts,Lowell,01852
+Malden|Massachusetts|02148,228,United States,East,Massachusetts,Malden,02148
+Marlborough|Massachusetts|01752,229,United States,East,Massachusetts,Marlborough,01752
+New Bedford|Massachusetts|02740,230,United States,East,Massachusetts,New Bedford,02740
+Quincy|Massachusetts|02169,231,United States,East,Massachusetts,Quincy,02169
+Revere|Massachusetts|02151,232,United States,East,Massachusetts,Revere,02151
+Concord|New Hampshire|03301,233,United States,East,New Hampshire,Concord,03301
+Dover|New Hampshire|03820,234,United States,East,New Hampshire,Dover,03820
+Nashua|New Hampshire|03060,235,United States,East,New Hampshire,Nashua,03060
+Atlantic City|New Jersey|08401,236,United States,East,New Jersey,Atlantic City,08401
+Bayonne|New Jersey|07002,237,United States,East,New Jersey,Bayonne,07002
+Belleville|New Jersey|07109,238,United States,East,New Jersey,Belleville,07109
+Bridgeton|New Jersey|08302,239,United States,East,New Jersey,Bridgeton,08302
+Clifton|New Jersey|07011,240,United States,East,New Jersey,Clifton,07011
+East Orange|New Jersey|07017,241,United States,East,New Jersey,East Orange,07017
+Hackensack|New Jersey|07601,242,United States,East,New Jersey,Hackensack,07601
+Lakewood|New Jersey|08701,243,United States,East,New Jersey,Lakewood,08701
+Linden|New Jersey|07036,244,United States,East,New Jersey,Linden,07036
+Morristown|New Jersey|07960,245,United States,East,New Jersey,Morristown,07960
+New Brunswick|New Jersey|08901,246,United States,East,New Jersey,New Brunswick,08901
+Orange|New Jersey|07050,247,United States,East,New Jersey,Orange,07050
+Passaic|New Jersey|07055,248,United States,East,New Jersey,Passaic,07055
+Paterson|New Jersey|07501,249,United States,East,New Jersey,Paterson,07501
+Perth Amboy|New Jersey|08861,250,United States,East,New Jersey,Perth Amboy,08861
+Plainfield|New Jersey|07060,251,United States,East,New Jersey,Plainfield,07060
+Vineland|New Jersey|08360,252,United States,East,New Jersey,Vineland,08360
+Westfield|New Jersey|07090,253,United States,East,New Jersey,Westfield,07090
+Auburn|New York|13021,254,United States,East,New York,Auburn,13021
+Buffalo|New York|14215,255,United States,East,New York,Buffalo,14215
+Freeport|New York|11520,256,United States,East,New York,Freeport,11520
+Hempstead|New York|11550,257,United States,East,New York,Hempstead,11550
+Jamestown|New York|14701,258,United States,East,New York,Jamestown,14701
+Lindenhurst|New York|11757,259,United States,East,New York,Lindenhurst,11757
+Long Beach|New York|11561,260,United States,East,New York,Long Beach,11561
+Mount Vernon|New York|10550,261,United States,East,New York,Mount Vernon,10550
+New Rochelle|New York|10801,262,United States,East,New York,New Rochelle,10801
+New York City|New York|10009,263,United States,East,New York,New York City,10009
+New York City|New York|10011,264,United States,East,New York,New York City,10011
+New York City|New York|10024,265,United States,East,New York,New York City,10024
+New York City|New York|10035,266,United States,East,New York,New York City,10035
+Niagara Falls|New York|14304,267,United States,East,New York,Niagara Falls,14304
+Oceanside|New York|11572,268,United States,East,New York,Oceanside,11572
+Rochester|New York|14609,269,United States,East,New York,Rochester,14609
+Rome|New York|13440,270,United States,East,New York,Rome,13440
+Troy|New York|12180,271,United States,East,New York,Troy,12180
+Utica|New York|13501,272,United States,East,New York,Utica,13501
+Watertown|New York|13601,273,United States,East,New York,Watertown,13601
+Yonkers|New York|10701,274,United States,East,New York,Yonkers,10701
+Akron|Ohio|44312,275,United States,East,Ohio,Akron,44312
+Bowling Green|Ohio|43402,276,United States,East,Ohio,Bowling Green,43402
+Cincinnati|Ohio|45231,277,United States,East,Ohio,Cincinnati,45231
+Cleveland|Ohio|44105,278,United States,East,Ohio,Cleveland,44105
+Columbus|Ohio|43229,279,United States,East,Ohio,Columbus,43229
+Cuyahoga Falls|Ohio|44221,280,United States,East,Ohio,Cuyahoga Falls,44221
+Dublin|Ohio|43017,281,United States,East,Ohio,Dublin,43017
+Elyria|Ohio|44035,282,United States,East,Ohio,Elyria,44035
+Fairfield|Ohio|45014,283,United States,East,Ohio,Fairfield,45014
+Grove City|Ohio|43123,284,United States,East,Ohio,Grove City,43123
+Hamilton|Ohio|45011,285,United States,East,Ohio,Hamilton,45011
+Kent|Ohio|44240,286,United States,East,Ohio,Kent,44240
+Lakewood|Ohio|44107,287,United States,East,Ohio,Lakewood,44107
+Lancaster|Ohio|43130,288,United States,East,Ohio,Lancaster,43130
+Lorain|Ohio|44052,289,United States,East,Ohio,Lorain,44052
+Marion|Ohio|43302,290,United States,East,Ohio,Marion,43302
+Mason|Ohio|45040,291,United States,East,Ohio,Mason,45040
+Medina|Ohio|44256,292,United States,East,Ohio,Medina,44256
+Mentor|Ohio|44060,293,United States,East,Ohio,Mentor,44060
+Newark|Ohio|43055,294,United States,East,Ohio,Newark,43055
+Parma|Ohio|44134,295,United States,East,Ohio,Parma,44134
+Springfield|Ohio|45503,296,United States,East,Ohio,Springfield,45503
+Toledo|Ohio|43615,297,United States,East,Ohio,Toledo,43615
+Troy|Ohio|45373,298,United States,East,Ohio,Troy,45373
+Allentown|Pennsylvania|18103,299,United States,East,Pennsylvania,Allentown,18103
+Altoona|Pennsylvania|16602,300,United States,East,Pennsylvania,Altoona,16602
+Bethlehem|Pennsylvania|18018,301,United States,East,Pennsylvania,Bethlehem,18018
+Chester|Pennsylvania|19013,302,United States,East,Pennsylvania,Chester,19013
+Lancaster|Pennsylvania|17602,303,United States,East,Pennsylvania,Lancaster,17602
+Philadelphia|Pennsylvania|19120,304,United States,East,Pennsylvania,Philadelphia,19120
+Philadelphia|Pennsylvania|19134,305,United States,East,Pennsylvania,Philadelphia,19134
+Philadelphia|Pennsylvania|19140,306,United States,East,Pennsylvania,Philadelphia,19140
+Philadelphia|Pennsylvania|19143,307,United States,East,Pennsylvania,Philadelphia,19143
+Reading|Pennsylvania|19601,308,United States,East,Pennsylvania,Reading,19601
+York|Pennsylvania|17403,309,United States,East,Pennsylvania,York,17403
+Cranston|Rhode Island|02920,310,United States,East,Rhode Island,Cranston,02920
+Providence|Rhode Island|02908,311,United States,East,Rhode Island,Providence,02908
+Warwick|Rhode Island|02886,312,United States,East,Rhode Island,Warwick,02886
+Woonsocket|Rhode Island|02895,313,United States,East,Rhode Island,Woonsocket,02895
+Burlington|Vermont|05408,314,United States,East,Vermont,Burlington,05408
+Wheeling|West Virginia|26003,315,United States,East,West Virginia,Wheeling,26003
+Auburn|Alabama|36830,316,United States,South,Alabama,Auburn,36830
+Decatur|Alabama|35601,317,United States,South,Alabama,Decatur,35601
+Florence|Alabama|35630,318,United States,South,Alabama,Florence,35630
+Hoover|Alabama|35244,319,United States,South,Alabama,Hoover,35244
+Huntsville|Alabama|35810,320,United States,South,Alabama,Huntsville,35810
+Mobile|Alabama|36608,321,United States,South,Alabama,Mobile,36608
+Montgomery|Alabama|36116,322,United States,South,Alabama,Montgomery,36116
+Tuscaloosa|Alabama|35401,323,United States,South,Alabama,Tuscaloosa,35401
+Conway|Arkansas|72032,324,United States,South,Arkansas,Conway,72032
+Fayetteville|Arkansas|72701,325,United States,South,Arkansas,Fayetteville,72701
+Hot Springs|Arkansas|71901,326,United States,South,Arkansas,Hot Springs,71901
+Jonesboro|Arkansas|72401,327,United States,South,Arkansas,Jonesboro,72401
+Little Rock|Arkansas|72209,328,United States,South,Arkansas,Little Rock,72209
+Pine Bluff|Arkansas|71603,329,United States,South,Arkansas,Pine Bluff,71603
+Rogers|Arkansas|72756,330,United States,South,Arkansas,Rogers,72756
+Springdale|Arkansas|72762,331,United States,South,Arkansas,Springdale,72762
+Texarkana|Arkansas|71854,332,United States,South,Arkansas,Texarkana,71854
+Apopka|Florida|32712,333,United States,South,Florida,Apopka,32712
+Boca Raton|Florida|33433,334,United States,South,Florida,Boca Raton,33433
+Boynton Beach|Florida|33437,335,United States,South,Florida,Boynton Beach,33437
+Coral Gables|Florida|33134,336,United States,South,Florida,Coral Gables,33134
+Coral Springs|Florida|33065,337,United States,South,Florida,Coral Springs,33065
+Daytona Beach|Florida|32114,338,United States,South,Florida,Daytona Beach,32114
+Delray Beach|Florida|33445,339,United States,South,Florida,Delray Beach,33445
+Deltona|Florida|32725,340,United States,South,Florida,Deltona,32725
+Fort Lauderdale|Florida|33311,341,United States,South,Florida,Fort Lauderdale,33311
+Hialeah|Florida|33012,342,United States,South,Florida,Hialeah,33012
+Hollywood|Florida|33021,343,United States,South,Florida,Hollywood,33021
+Homestead|Florida|33030,344,United States,South,Florida,Homestead,33030
+Jacksonville|Florida|32216,345,United States,South,Florida,Jacksonville,32216
+Jupiter|Florida|33458,346,United States,South,Florida,Jupiter,33458
+Kissimmee|Florida|34741,347,United States,South,Florida,Kissimmee,34741
+Lakeland|Florida|33801,348,United States,South,Florida,Lakeland,33801
+Margate|Florida|33063,349,United States,South,Florida,Margate,33063
+Melbourne|Florida|32935,350,United States,South,Florida,Melbourne,32935
+Miami|Florida|33142,351,United States,South,Florida,Miami,33142
+Miami|Florida|33178,352,United States,South,Florida,Miami,33178
+Miami|Florida|33180,353,United States,South,Florida,Miami,33180
+Miramar|Florida|33023,354,United States,South,Florida,Miramar,33023
+North Miami|Florida|33161,355,United States,South,Florida,North Miami,33161
+Orlando|Florida|32839,356,United States,South,Florida,Orlando,32839
+Ormond Beach|Florida|32174,357,United States,South,Florida,Ormond Beach,32174
+Palm Coast|Florida|32137,358,United States,South,Florida,Palm Coast,32137
+Pembroke Pines|Florida|33024,359,United States,South,Florida,Pembroke Pines,33024
+Pensacola|Florida|32503,360,United States,South,Florida,Pensacola,32503
+Plantation|Florida|33317,361,United States,South,Florida,Plantation,33317
+Pompano Beach|Florida|33068,362,United States,South,Florida,Pompano Beach,33068
+Port Orange|Florida|32127,363,United States,South,Florida,Port Orange,32127
+Port Saint Lucie|Florida|34952,364,United States,South,Florida,Port Saint Lucie,34952
+Saint Petersburg|Florida|33710,365,United States,South,Florida,Saint Petersburg,33710
+Sanford|Florida|32771,366,United States,South,Florida,Sanford,32771
+Tallahassee|Florida|32303,367,United States,South,Florida,Tallahassee,32303
+Tamarac|Florida|33319,368,United States,South,Florida,Tamarac,33319
+Tampa|Florida|33614,369,United States,South,Florida,Tampa,33614
+West Palm Beach|Florida|33407,370,United States,South,Florida,West Palm Beach,33407
+Athens|Georgia|30605,371,United States,South,Georgia,Athens,30605
+Atlanta|Georgia|30318,372,United States,South,Georgia,Atlanta,30318
+Columbus|Georgia|31907,373,United States,South,Georgia,Columbus,31907
+East Point|Georgia|30344,374,United States,South,Georgia,East Point,30344
+Macon|Georgia|31204,375,United States,South,Georgia,Macon,31204
+Marietta|Georgia|30062,376,United States,South,Georgia,Marietta,30062
+Roswell|Georgia|30076,377,United States,South,Georgia,Roswell,30076
+Sandy Springs|Georgia|30328,378,United States,South,Georgia,Sandy Springs,30328
+Smyrna|Georgia|30080,379,United States,South,Georgia,Smyrna,30080
+Warner Robins|Georgia|31088,380,United States,South,Georgia,Warner Robins,31088
+Woodstock|Georgia|30188,381,United States,South,Georgia,Woodstock,30188
+Bowling Green|Kentucky|42104,382,United States,South,Kentucky,Bowling Green,42104
+Florence|Kentucky|41042,383,United States,South,Kentucky,Florence,41042
+Georgetown|Kentucky|40324,384,United States,South,Kentucky,Georgetown,40324
+Henderson|Kentucky|42420,385,United States,South,Kentucky,Henderson,42420
+Louisville|Kentucky|40214,386,United States,South,Kentucky,Louisville,40214
+Murray|Kentucky|42071,387,United States,South,Kentucky,Murray,42071
+Owensboro|Kentucky|42301,388,United States,South,Kentucky,Owensboro,42301
+Richmond|Kentucky|40475,389,United States,South,Kentucky,Richmond,40475
+Bossier City|Louisiana|71111,390,United States,South,Louisiana,Bossier City,71111
+Kenner|Louisiana|70065,391,United States,South,Louisiana,Kenner,70065
+Lafayette|Louisiana|70506,392,United States,South,Louisiana,Lafayette,70506
+Lake Charles|Louisiana|70601,393,United States,South,Louisiana,Lake Charles,70601
+Monroe|Louisiana|71203,394,United States,South,Louisiana,Monroe,71203
+Gulfport|Mississippi|39503,395,United States,South,Mississippi,Gulfport,39503
+Hattiesburg|Mississippi|39401,396,United States,South,Mississippi,Hattiesburg,39401
+Jackson|Mississippi|39212,397,United States,South,Mississippi,Jackson,39212
+Southaven|Mississippi|38671,398,United States,South,Mississippi,Southaven,38671
+Asheville|North Carolina|28806,399,United States,South,North Carolina,Asheville,28806
+Burlington|North Carolina|27217,400,United States,South,North Carolina,Burlington,27217
+Cary|North Carolina|27511,401,United States,South,North Carolina,Cary,27511
+Chapel Hill|North Carolina|27514,402,United States,South,North Carolina,Chapel Hill,27514
+Charlotte|North Carolina|28205,403,United States,South,North Carolina,Charlotte,28205
+Concord|North Carolina|28027,404,United States,South,North Carolina,Concord,28027
+Durham|North Carolina|27707,405,United States,South,North Carolina,Durham,27707
+Fayetteville|North Carolina|28314,406,United States,South,North Carolina,Fayetteville,28314
+Gastonia|North Carolina|28052,407,United States,South,North Carolina,Gastonia,28052
+Goldsboro|North Carolina|27534,408,United States,South,North Carolina,Goldsboro,27534
+Greensboro|North Carolina|27405,409,United States,South,North Carolina,Greensboro,27405
+Greenville|North Carolina|27834,410,United States,South,North Carolina,Greenville,27834
+Hickory|North Carolina|28601,411,United States,South,North Carolina,Hickory,28601
+Jacksonville|North Carolina|28540,412,United States,South,North Carolina,Jacksonville,28540
+Monroe|North Carolina|28110,413,United States,South,North Carolina,Monroe,28110
+Raleigh|North Carolina|27604,414,United States,South,North Carolina,Raleigh,27604
+Thomasville|North Carolina|27360,415,United States,South,North Carolina,Thomasville,27360
+Wilmington|North Carolina|28403,416,United States,South,North Carolina,Wilmington,28403
+Wilson|North Carolina|27893,417,United States,South,North Carolina,Wilson,27893
+Columbia|South Carolina|29203,418,United States,South,South Carolina,Columbia,29203
+Florence|South Carolina|29501,419,United States,South,South Carolina,Florence,29501
+Mount Pleasant|South Carolina|29464,420,United States,South,South Carolina,Mount Pleasant,29464
+North Charleston|South Carolina|29406,421,United States,South,South Carolina,North Charleston,29406
+Rock Hill|South Carolina|29730,422,United States,South,South Carolina,Rock Hill,29730
+Summerville|South Carolina|29483,423,United States,South,South Carolina,Summerville,29483
+Bartlett|Tennessee|38134,424,United States,South,Tennessee,Bartlett,38134
+Bristol|Tennessee|37620,425,United States,South,Tennessee,Bristol,37620
+Chattanooga|Tennessee|37421,426,United States,South,Tennessee,Chattanooga,37421
+Clarksville|Tennessee|37042,427,United States,South,Tennessee,Clarksville,37042
+Columbia|Tennessee|38401,428,United States,South,Tennessee,Columbia,38401
+Franklin|Tennessee|37064,429,United States,South,Tennessee,Franklin,37064
+Hendersonville|Tennessee|37075,430,United States,South,Tennessee,Hendersonville,37075
+Jackson|Tennessee|38301,431,United States,South,Tennessee,Jackson,38301
+Johnson City|Tennessee|37604,432,United States,South,Tennessee,Johnson City,37604
+Knoxville|Tennessee|37918,433,United States,South,Tennessee,Knoxville,37918
+Lebanon|Tennessee|37087,434,United States,South,Tennessee,Lebanon,37087
+Memphis|Tennessee|38109,435,United States,South,Tennessee,Memphis,38109
+Murfreesboro|Tennessee|37130,436,United States,South,Tennessee,Murfreesboro,37130
+Nashville|Tennessee|37211,437,United States,South,Tennessee,Nashville,37211
+Smyrna|Tennessee|37167,438,United States,South,Tennessee,Smyrna,37167
+Alexandria|Virginia|22304,439,United States,South,Virginia,Alexandria,22304
+Arlington|Virginia|22204,440,United States,South,Virginia,Arlington,22204
+Charlottesville|Virginia|22901,441,United States,South,Virginia,Charlottesville,22901
+Chesapeake|Virginia|23320,442,United States,South,Virginia,Chesapeake,23320
+Hampton|Virginia|23666,443,United States,South,Virginia,Hampton,23666
+Harrisonburg|Virginia|22801,444,United States,South,Virginia,Harrisonburg,22801
+Newport News|Virginia|23602,445,United States,South,Virginia,Newport News,23602
+Richmond|Virginia|23223,446,United States,South,Virginia,Richmond,23223
+Salem|Virginia|24153,447,United States,South,Virginia,Salem,24153
+Springfield|Virginia|22153,448,United States,South,Virginia,Springfield,22153
+Suffolk|Virginia|23434,449,United States,South,Virginia,Suffolk,23434
+Virginia Beach|Virginia|23464,450,United States,South,Virginia,Virginia Beach,23464
+Waynesboro|Virginia|22980,451,United States,South,Virginia,Waynesboro,22980
+Avondale|Arizona|85323,452,United States,West,Arizona,Avondale,85323
+Bullhead City|Arizona|86442,453,United States,West,Arizona,Bullhead City,86442
+Chandler|Arizona|85224,454,United States,West,Arizona,Chandler,85224
+Gilbert|Arizona|85234,455,United States,West,Arizona,Gilbert,85234
+Glendale|Arizona|85301,456,United States,West,Arizona,Glendale,85301
+Mesa|Arizona|85204,457,United States,West,Arizona,Mesa,85204
+Peoria|Arizona|85345,458,United States,West,Arizona,Peoria,85345
+Phoenix|Arizona|85023,459,United States,West,Arizona,Phoenix,85023
+Scottsdale|Arizona|85254,460,United States,West,Arizona,Scottsdale,85254
+Sierra Vista|Arizona|85635,461,United States,West,Arizona,Sierra Vista,85635
+Tempe|Arizona|85281,462,United States,West,Arizona,Tempe,85281
+Tucson|Arizona|85705,463,United States,West,Arizona,Tucson,85705
+Yuma|Arizona|85364,464,United States,West,Arizona,Yuma,85364
+Anaheim|California|92804,465,United States,West,California,Anaheim,92804
+Antioch|California|94509,466,United States,West,California,Antioch,94509
+Apple Valley|California|92307,467,United States,West,California,Apple Valley,92307
+Bakersfield|California|93309,468,United States,West,California,Bakersfield,93309
+Brentwood|California|94513,469,United States,West,California,Brentwood,94513
+Burbank|California|91505,470,United States,West,California,Burbank,91505
+Camarillo|California|93010,471,United States,West,California,Camarillo,93010
+Chico|California|95928,472,United States,West,California,Chico,95928
+Chula Vista|California|91911,473,United States,West,California,Chula Vista,91911
+Citrus Heights|California|95610,474,United States,West,California,Citrus Heights,95610
+Coachella|California|92236,475,United States,West,California,Coachella,92236
+Concord|California|94521,476,United States,West,California,Concord,94521
+Costa Mesa|California|92627,477,United States,West,California,Costa Mesa,92627
+Danville|California|94526,478,United States,West,California,Danville,94526
+Davis|California|95616,479,United States,West,California,Davis,95616
+Dublin|California|94568,480,United States,West,California,Dublin,94568
+El Cajon|California|92020,481,United States,West,California,El Cajon,92020
+Encinitas|California|92024,482,United States,West,California,Encinitas,92024
+Escondido|California|92025,483,United States,West,California,Escondido,92025
+Fairfield|California|94533,484,United States,West,California,Fairfield,94533
+Fresno|California|93727,485,United States,West,California,Fresno,93727
+Hesperia|California|92345,486,United States,West,California,Hesperia,92345
+Huntington Beach|California|92646,487,United States,West,California,Huntington Beach,92646
+Inglewood|California|90301,488,United States,West,California,Inglewood,90301
+La Mesa|California|91941,489,United States,West,California,La Mesa,91941
+La Quinta|California|92253,490,United States,West,California,La Quinta,92253
+Laguna Niguel|California|92677,491,United States,West,California,Laguna Niguel,92677
+Lake Elsinore|California|92530,492,United States,West,California,Lake Elsinore,92530
+Lake Forest|California|92630,493,United States,West,California,Lake Forest,92630
+Lakewood|California|90712,494,United States,West,California,Lakewood,90712
+Lancaster|California|93534,495,United States,West,California,Lancaster,93534
+Lodi|California|95240,496,United States,West,California,Lodi,95240
+Long Beach|California|90805,497,United States,West,California,Long Beach,90805
+Los Angeles|California|90004,498,United States,West,California,Los Angeles,90004
+Los Angeles|California|90008,499,United States,West,California,Los Angeles,90008
+Los Angeles|California|90032,500,United States,West,California,Los Angeles,90032
+Los Angeles|California|90036,501,United States,West,California,Los Angeles,90036
+Los Angeles|California|90045,502,United States,West,California,Los Angeles,90045
+Los Angeles|California|90049,503,United States,West,California,Los Angeles,90049
+Manteca|California|95336,504,United States,West,California,Manteca,95336
+Mission Viejo|California|92691,505,United States,West,California,Mission Viejo,92691
+Modesto|California|95351,506,United States,West,California,Modesto,95351
+Montebello|California|90640,507,United States,West,California,Montebello,90640
+Moreno Valley|California|92553,508,United States,West,California,Moreno Valley,92553
+Morgan Hill|California|95037,509,United States,West,California,Morgan Hill,95037
+Murrieta|California|92563,510,United States,West,California,Murrieta,92563
+Oakland|California|94601,511,United States,West,California,Oakland,94601
+Oceanside|California|92054,512,United States,West,California,Oceanside,92054
+Ontario|California|91761,513,United States,West,California,Ontario,91761
+Oxnard|California|93030,514,United States,West,California,Oxnard,93030
+Pasadena|California|91104,515,United States,West,California,Pasadena,91104
+Pico Rivera|California|90660,516,United States,West,California,Pico Rivera,90660
+Pomona|California|91767,517,United States,West,California,Pomona,91767
+Rancho Cucamonga|California|91730,518,United States,West,California,Rancho Cucamonga,91730
+Redding|California|96003,519,United States,West,California,Redding,96003
+Redlands|California|92374,520,United States,West,California,Redlands,92374
+Redondo Beach|California|90278,521,United States,West,California,Redondo Beach,90278
+Redwood City|California|94061,522,United States,West,California,Redwood City,94061
+Riverside|California|92503,523,United States,West,California,Riverside,92503
+Roseville|California|95661,524,United States,West,California,Roseville,95661
+Sacramento|California|95823,525,United States,West,California,Sacramento,95823
+Salinas|California|93905,526,United States,West,California,Salinas,93905
+San Bernardino|California|92404,527,United States,West,California,San Bernardino,92404
+San Clemente|California|92672,528,United States,West,California,San Clemente,92672
+San Diego|California|92024,529,United States,West,California,San Diego,92024
+San Diego|California|92037,530,United States,West,California,San Diego,92037
+San Diego|California|92105,531,United States,West,California,San Diego,92105
+San Francisco|California|94109,532,United States,West,California,San Francisco,94109
+San Francisco|California|94110,533,United States,West,California,San Francisco,94110
+San Francisco|California|94122,534,United States,West,California,San Francisco,94122
+San Gabriel|California|91776,535,United States,West,California,San Gabriel,91776
+San Jose|California|95123,536,United States,West,California,San Jose,95123
+San Luis Obispo|California|93405,537,United States,West,California,San Luis Obispo,93405
+San Mateo|California|94403,538,United States,West,California,San Mateo,94403
+Santa Ana|California|92704,539,United States,West,California,Santa Ana,92704
+Santa Barbara|California|93101,540,United States,West,California,Santa Barbara,93101
+Santa Clara|California|95051,541,United States,West,California,Santa Clara,95051
+Santa Maria|California|93454,542,United States,West,California,Santa Maria,93454
+Stockton|California|95207,543,United States,West,California,Stockton,95207
+Sunnyvale|California|94086,544,United States,West,California,Sunnyvale,94086
+Temecula|California|92592,545,United States,West,California,Temecula,92592
+Thousand Oaks|California|91360,546,United States,West,California,Thousand Oaks,91360
+Torrance|California|90503,547,United States,West,California,Torrance,90503
+Vacaville|California|95687,548,United States,West,California,Vacaville,95687
+Vallejo|California|94591,549,United States,West,California,Vallejo,94591
+Visalia|California|93277,550,United States,West,California,Visalia,93277
+Westminster|California|92683,551,United States,West,California,Westminster,92683
+Whittier|California|90604,552,United States,West,California,Whittier,90604
+Woodland|California|95695,553,United States,West,California,Woodland,95695
+Yucaipa|California|92399,554,United States,West,California,Yucaipa,92399
+Arvada|Colorado|80004,555,United States,West,Colorado,Arvada,80004
+Aurora|Colorado|80013,556,United States,West,Colorado,Aurora,80013
+Broomfield|Colorado|80020,557,United States,West,Colorado,Broomfield,80020
+Colorado Springs|Colorado|80906,558,United States,West,Colorado,Colorado Springs,80906
+Commerce City|Colorado|80022,559,United States,West,Colorado,Commerce City,80022
+Denver|Colorado|80219,560,United States,West,Colorado,Denver,80219
+Englewood|Colorado|80112,561,United States,West,Colorado,Englewood,80112
+Fort Collins|Colorado|80525,562,United States,West,Colorado,Fort Collins,80525
+Greeley|Colorado|80634,563,United States,West,Colorado,Greeley,80634
+Littleton|Colorado|80122,564,United States,West,Colorado,Littleton,80122
+Longmont|Colorado|80501,565,United States,West,Colorado,Longmont,80501
+Louisville|Colorado|80027,566,United States,West,Colorado,Louisville,80027
+Loveland|Colorado|80538,567,United States,West,Colorado,Loveland,80538
+Parker|Colorado|80134,568,United States,West,Colorado,Parker,80134
+Pueblo|Colorado|81001,569,United States,West,Colorado,Pueblo,81001
+Thornton|Colorado|80229,570,United States,West,Colorado,Thornton,80229
+Boise|Idaho|83704,571,United States,West,Idaho,Boise,83704
+Caldwell|Idaho|83605,572,United States,West,Idaho,Caldwell,83605
+Lewiston|Idaho|83501,573,United States,West,Idaho,Lewiston,83501
+Meridian|Idaho|83642,574,United States,West,Idaho,Meridian,83642
+Pocatello|Idaho|83201,575,United States,West,Idaho,Pocatello,83201
+Twin Falls|Idaho|83301,576,United States,West,Idaho,Twin Falls,83301
+Billings|Montana|59102,577,United States,West,Montana,Billings,59102
+Bozeman|Montana|59715,578,United States,West,Montana,Bozeman,59715
+Great Falls|Montana|59405,579,United States,West,Montana,Great Falls,59405
+Helena|Montana|59601,580,United States,West,Montana,Helena,59601
+Missoula|Montana|59801,581,United States,West,Montana,Missoula,59801
+Henderson|Nevada|89015,582,United States,West,Nevada,Henderson,89015
+Las Vegas|Nevada|89115,583,United States,West,Nevada,Las Vegas,89115
+North Las Vegas|Nevada|89031,584,United States,West,Nevada,North Las Vegas,89031
+Reno|Nevada|89502,585,United States,West,Nevada,Reno,89502
+Sparks|Nevada|89431,586,United States,West,Nevada,Sparks,89431
+Albuquerque|New Mexico|87105,587,United States,West,New Mexico,Albuquerque,87105
+Carlsbad|New Mexico|88220,588,United States,West,New Mexico,Carlsbad,88220
+Clovis|New Mexico|88101,589,United States,West,New Mexico,Clovis,88101
+Farmington|New Mexico|87401,590,United States,West,New Mexico,Farmington,87401
+Las Cruces|New Mexico|88001,591,United States,West,New Mexico,Las Cruces,88001
+Rio Rancho|New Mexico|87124,592,United States,West,New Mexico,Rio Rancho,87124
+Santa Fe|New Mexico|87505,593,United States,West,New Mexico,Santa Fe,87505
+Eugene|Oregon|97405,594,United States,West,Oregon,Eugene,97405
+Gresham|Oregon|97030,595,United States,West,Oregon,Gresham,97030
+Hillsboro|Oregon|97123,596,United States,West,Oregon,Hillsboro,97123
+Medford|Oregon|97504,597,United States,West,Oregon,Medford,97504
+Portland|Oregon|97206,598,United States,West,Oregon,Portland,97206
+Redmond|Oregon|97756,599,United States,West,Oregon,Redmond,97756
+Salem|Oregon|97301,600,United States,West,Oregon,Salem,97301
+Springfield|Oregon|97477,601,United States,West,Oregon,Springfield,97477
+Tigard|Oregon|97224,602,United States,West,Oregon,Tigard,97224
+Draper|Utah|84020,603,United States,West,Utah,Draper,84020
+Layton|Utah|84041,604,United States,West,Utah,Layton,84041
+Lehi|Utah|84043,605,United States,West,Utah,Lehi,84043
+Logan|Utah|84321,606,United States,West,Utah,Logan,84321
+Murray|Utah|84107,607,United States,West,Utah,Murray,84107
+Orem|Utah|84057,608,United States,West,Utah,Orem,84057
+Pleasant Grove|Utah|84062,609,United States,West,Utah,Pleasant Grove,84062
+Provo|Utah|84604,610,United States,West,Utah,Provo,84604
+Salt Lake City|Utah|84106,611,United States,West,Utah,Salt Lake City,84106
+West Jordan|Utah|84084,612,United States,West,Utah,West Jordan,84084
+Auburn|Washington|98002,613,United States,West,Washington,Auburn,98002
+Bellevue|Washington|98006,614,United States,West,Washington,Bellevue,98006
+Bellingham|Washington|98226,615,United States,West,Washington,Bellingham,98226
+Covington|Washington|98042,616,United States,West,Washington,Covington,98042
+Des Moines|Washington|98198,617,United States,West,Washington,Des Moines,98198
+Edmonds|Washington|98026,618,United States,West,Washington,Edmonds,98026
+Everett|Washington|98208,619,United States,West,Washington,Everett,98208
+Kent|Washington|98031,620,United States,West,Washington,Kent,98031
+Longview|Washington|98632,621,United States,West,Washington,Longview,98632
+Marysville|Washington|98270,622,United States,West,Washington,Marysville,98270
+Olympia|Washington|98502,623,United States,West,Washington,Olympia,98502
+Pasco|Washington|99301,624,United States,West,Washington,Pasco,99301
+Redmond|Washington|98052,625,United States,West,Washington,Redmond,98052
+Renton|Washington|98059,626,United States,West,Washington,Renton,98059
+Seattle|Washington|98103,627,United States,West,Washington,Seattle,98103
+Seattle|Washington|98105,628,United States,West,Washington,Seattle,98105
+Seattle|Washington|98115,629,United States,West,Washington,Seattle,98115
+Spokane|Washington|99207,630,United States,West,Washington,Spokane,99207
+Vancouver|Washington|98661,631,United States,West,Washington,Vancouver,98661
+Cheyenne|Wyoming|82001,632,United States,West,Wyoming,Cheyenne,82001

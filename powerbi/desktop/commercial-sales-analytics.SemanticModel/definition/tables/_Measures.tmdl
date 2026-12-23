@@ -1,0 +1,130 @@
+table _Measures
+	lineageTag: 95a51397-8d5b-4467-9c7d-198f8494ada1
+
+	measure 'Total Sales' = SUM ( fact_sales[sales] )
+		formatString: #,##0.00
+		lineageTag: bed9cd6e-bee8-4511-94a7-024a6e2cd45d
+
+	measure 'Total Profit' = SUM ( fact_sales[profit] )
+		formatString: #,##0.00
+		lineageTag: a8ca966b-37f3-448a-acb9-f3611b8775e4
+
+	measure 'Total Quantity' = SUM ( fact_sales[quantity] )
+		formatString: #,##0
+		lineageTag: 94e0f5b3-65ba-4711-a23b-d503a2442e71
+
+	measure 'Total Orders' = DISTINCTCOUNT ( fact_sales[order_id] )
+		formatString: #,##0
+		lineageTag: e93b69f4-c001-4e0a-99da-e735826ab026
+
+	measure 'Total Customers' = DISTINCTCOUNT ( fact_sales[customer_id] )
+		formatString: #,##0
+		lineageTag: b2c0696b-9154-4503-b1f4-f578d2a45fc5
+
+	measure 'Total Order Lines' = COUNTROWS ( fact_sales )
+		formatString: #,##0
+		lineageTag: 8de43e6f-d4e8-46b7-ae09-ed5223886f96
+
+	measure 'Profit Margin' = DIVIDE ( [Total Profit], [Total Sales] )
+		formatString: 0.00%
+		lineageTag: 518cca61-dcb2-4811-8fb7-c970f3fe8251
+
+	measure 'Average Order Value' = DIVIDE ( [Total Sales], [Total Orders] )
+		formatString: #,##0.00
+		lineageTag: 54be282a-80b9-4383-99cf-fb3ab8a84f36
+
+	measure 'Average Profit per Order' = DIVIDE ( [Total Profit], [Total Orders] )
+		formatString: #,##0.00
+		lineageTag: f7678ef4-1ed9-457b-bae2-2cdd70db164b
+
+	measure 'Average Profit per Customer' = DIVIDE ( [Total Profit], [Total Customers] )
+		formatString: #,##0.00
+		lineageTag: cb7013f3-a9ec-46c2-b303-02b7619dd253
+
+	measure 'Average Discount' = DIVIDE ( SUMX ( fact_sales, fact_sales[sales] * fact_sales[discount] ), [Total Sales] )
+		formatString: 0.00%
+		lineageTag: 08025ba7-a092-4dee-8e6e-b06131bb6722
+
+	measure 'Loss Lines' = CALCULATE ( COUNTROWS ( fact_sales ), fact_sales[is_loss_line] = TRUE )
+		formatString: #,##0
+		lineageTag: e296022b-36d2-4855-8558-b26fa99f6a3f
+
+	measure 'Share of Loss Lines' = DIVIDE ( [Loss Lines], [Total Order Lines] )
+		formatString: 0.00%
+		lineageTag: e91e95d6-2c40-4d6a-a3f4-4ffa1c59c0c7
+
+	measure 'Loss-Making Sales' = CALCULATE ( [Total Sales], fact_sales[is_loss_line] = TRUE )
+		formatString: #,##0.00
+		lineageTag: fba17ab6-4bef-4cce-85ca-8f07d200b541
+
+	measure 'Negative Profit Sales %' = DIVIDE ( [Loss-Making Sales], [Total Sales] )
+		formatString: 0.00%
+		lineageTag: 118df93a-7823-463f-80e0-17262711307e
+
+	measure 'Profit at Discount 30pct Plus' = CALCULATE ( [Total Profit], fact_sales[discount] > 0.30 )
+		formatString: #,##0.00
+		lineageTag: b78e7514-e00e-4732-9abf-96a6f7a12fa4
+
+	measure 'Loss Orders' =
+			CALCULATE (
+			COUNTROWS (
+			FILTER (
+			ADDCOLUMNS ( VALUES ( fact_sales[order_id] ), "@p", CALCULATE ( [Total Profit] ) ),
+			[@p] < 0
+			)
+			)
+			)
+		formatString: #,##0
+		lineageTag: 8922123f-3cf6-4ff8-9cf5-2e15f4de1245
+
+	measure 'Share of Loss Orders' = DIVIDE ( [Loss Orders], [Total Orders] )
+		formatString: 0.00%
+		lineageTag: e5784922-2422-416d-9169-5b3f7df95a11
+
+	measure 'Sales LY' = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( dim_date[date_key] ) )
+		formatString: #,##0.00
+		lineageTag: 4bf7b32b-d12d-4982-96e6-0223cf4fad65
+
+	measure 'Sales Growth YoY' = DIVIDE ( [Total Sales] - [Sales LY], [Sales LY] )
+		formatString: 0.00%
+		lineageTag: 61963432-c836-4ddd-941c-d8aa582e3995
+
+	measure 'Profit LY' = CALCULATE ( [Total Profit], SAMEPERIODLASTYEAR ( dim_date[date_key] ) )
+		formatString: #,##0.00
+		lineageTag: d0f15b6e-4b78-4e4a-a50c-73e0d02b82f7
+
+	measure 'Profit Growth YoY' = DIVIDE ( [Total Profit] - [Profit LY], [Profit LY] )
+		formatString: 0.00%
+		lineageTag: 5b50990d-c1ae-45b6-8add-e1129412faad
+
+	measure 'Profit per Customer Rank' = RANKX ( ALLSELECTED ( dim_customer[customer_id] ), [Total Profit], , DESC )
+		formatString: #,##0
+		lineageTag: bcd8ee98-c151-4dc5-b457-ac5d6a09ad32
+
+	measure 'Top Customer Profit' = IF ( RANKX ( ALLSELECTED ( dim_customer ), [Total Profit], , DESC, DENSE ) <= 10, [Total Profit] )
+		formatString: #,##0.00
+		lineageTag: b015732b-c917-412f-bf15-1ec206ba26c2
+
+	measure 'Bottom Customer Profit' = IF ( RANKX ( ALLSELECTED ( dim_customer ), [Total Profit], , ASC, DENSE ) <= 10, [Total Profit] )
+		formatString: #,##0.00
+		lineageTag: 16d15be8-c5f7-4b23-b868-d5eedbe4f77f
+
+	measure 'Customer Cumulative Profit Share' = VAR CurrentProfit = [Total Profit] VAR SelectedCustomers = ALLSELECTED ( dim_customer ) RETURN DIVIDE ( SUMX ( FILTER ( SelectedCustomers, CALCULATE ( [Total Profit] ) >= CurrentProfit ), CALCULATE ( [Total Profit] ) ), CALCULATE ( [Total Profit], SelectedCustomers ) )
+		formatString: 0.00%
+		lineageTag: 0ed8bde5-f729-4742-abd6-5ab2dbc1e300
+
+	measure 'Average Ship Days' = AVERAGE ( fact_sales[ship_days] )
+		formatString: #,##0
+		lineageTag: 795c76f8-e0d6-4eba-9a2c-6f246f2bf988
+
+	column Placeholder
+		dataType: int64
+		isHidden
+		lineageTag: 64dfabd3-a7d9-412e-b1ce-8a1e1254d1b6
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+	partition _Measures = m
+		mode: import
+		source = #table(type table [Placeholder = Int64.Type], {{0}})
+

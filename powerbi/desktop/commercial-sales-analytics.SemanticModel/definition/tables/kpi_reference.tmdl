@@ -1,0 +1,127 @@
+table kpi_reference
+	lineageTag: 51bd91b8-b7a5-4a38-b124-2a68495bbcd8
+
+	column total_sales
+		dataType: double
+		lineageTag: 3aa84d18-9bb7-49d7-a8fe-71d48db634cf
+		summarizeBy: none
+		sourceColumn: total_sales
+
+	column total_profit
+		dataType: double
+		lineageTag: 553ed5ba-6ab5-4356-bb65-a5f6bf6f1a1d
+		summarizeBy: none
+		sourceColumn: total_profit
+
+	column profit_margin
+		dataType: double
+		lineageTag: 25a972c6-424f-4e95-90e6-c7060233e5d2
+		summarizeBy: none
+		sourceColumn: profit_margin
+
+	column total_orders
+		dataType: int64
+		lineageTag: 2b8e2787-2bc6-4b83-a9eb-1cf42cbfe728
+		summarizeBy: none
+		sourceColumn: total_orders
+
+	column total_customers
+		dataType: int64
+		lineageTag: 35698524-c2cb-4283-8a0c-99c85aafc860
+		summarizeBy: none
+		sourceColumn: total_customers
+
+	column total_quantity
+		dataType: int64
+		lineageTag: f7099d50-3bdb-4f3b-8484-8f38774964fa
+		summarizeBy: none
+		sourceColumn: total_quantity
+
+	column total_order_lines
+		dataType: int64
+		lineageTag: c48f5219-a75f-4cef-acf2-f8689d1e9cf2
+		summarizeBy: none
+		sourceColumn: total_order_lines
+
+	column avg_order_value
+		dataType: double
+		lineageTag: 80788e50-39eb-4bba-8767-f56493b2c558
+		summarizeBy: none
+		sourceColumn: avg_order_value
+
+	column avg_profit_per_order
+		dataType: double
+		lineageTag: 654e5b19-7b44-4987-8415-4c7ca93624ec
+		summarizeBy: none
+		sourceColumn: avg_profit_per_order
+
+	column avg_profit_per_customer
+		dataType: double
+		lineageTag: f48d7043-bad7-4477-a4e8-2d90e67698fe
+		summarizeBy: none
+		sourceColumn: avg_profit_per_customer
+
+	column avg_sales_per_customer
+		dataType: double
+		lineageTag: 3c929f7e-3d7e-4158-bd85-6b8ee00a32d2
+		summarizeBy: none
+		sourceColumn: avg_sales_per_customer
+
+	column avg_discount_weighted
+		dataType: double
+		lineageTag: 814a8dcf-ecf6-4109-8ee2-9189cb261b07
+		summarizeBy: none
+		sourceColumn: avg_discount_weighted
+
+	column avg_discount_line
+		dataType: double
+		lineageTag: 904e892d-0c16-45e0-a769-be4cf798d06f
+		summarizeBy: none
+		sourceColumn: avg_discount_line
+
+	column share_discounted_lines
+		dataType: double
+		lineageTag: 941508bb-2c1f-4625-ae12-9c377349e153
+		summarizeBy: none
+		sourceColumn: share_discounted_lines
+
+	column negative_profit_sales_share
+		dataType: double
+		lineageTag: ae5168b4-49ac-4f1a-b8ee-2b70ba81ef55
+		summarizeBy: none
+		sourceColumn: negative_profit_sales_share
+
+	column share_loss_lines
+		dataType: double
+		lineageTag: b36d6739-cf7e-49fd-8c05-919a7616c58f
+		summarizeBy: none
+		sourceColumn: share_loss_lines
+
+	column first_order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e12d0d26-5edc-436f-b04d-63e0fdaef700
+		summarizeBy: none
+		sourceColumn: first_order_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_order_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 02151b6b-5a2e-4b68-9af9-64be0c2ec70a
+		summarizeBy: none
+		sourceColumn: last_order_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition kpi_reference = m
+		mode: import
+		source =
+				let Source = Csv.Document(File.Contents("C:\Users\a7mds\OneDrive - Mansoura University - Main\Desktop\commercial-sales-analytics\data\exports\powerbi\kpi_reference.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"total_sales", type number}, {"total_profit", type number}, {"profit_margin", type number}, {"total_orders", Int64.Type}, {"total_customers", Int64.Type}, {"total_quantity", Int64.Type}, {"total_order_lines", Int64.Type}, {"avg_order_value", type number}, {"avg_profit_per_order", type number}, {"avg_profit_per_customer", type number}, {"avg_sales_per_customer", type number}, {"avg_discount_weighted", type number}, {"avg_discount_line", type number}, {"share_discounted_lines", type number}, {"negative_profit_sales_share", type number}, {"share_loss_lines", type number}, {"first_order_date", type date}, {"last_order_date", type date}}, "en-US")
+				in Types
+
+	annotation PBI_ResultType = Table
+

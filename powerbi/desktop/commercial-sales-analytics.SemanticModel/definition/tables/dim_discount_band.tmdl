@@ -1,0 +1,64 @@
+table dim_discount_band
+	lineageTag: 65e81d3d-3454-441c-b548-ad6f87b3bdc1
+
+	column band_key
+		dataType: string
+		lineageTag: ce5f38c8-a431-4489-8849-f7987b8391af
+		summarizeBy: none
+		sourceColumn: band_key
+
+	column band_label
+		dataType: string
+		lineageTag: d9cd226b-fffb-470a-a1b7-44a65b5ee7f7
+		summarizeBy: none
+		sourceColumn: band_label
+		sortByColumn: band_order
+
+	column lower_bound
+		dataType: double
+		lineageTag: 6f08dbe7-3ab8-4acf-b0c7-a2e9bcf3ad2d
+		summarizeBy: none
+		sourceColumn: lower_bound
+
+	column upper_bound
+		dataType: double
+		lineageTag: adcc9d0d-524d-4e3b-ac27-cf41c13d8a6e
+		summarizeBy: none
+		sourceColumn: upper_bound
+
+	column is_lower_inclusive
+		dataType: boolean
+		lineageTag: b6252614-9ca2-48a1-bab9-0ea1b134d889
+		summarizeBy: none
+		sourceColumn: is_lower_inclusive
+
+	column is_upper_inclusive
+		dataType: boolean
+		lineageTag: 135de67d-d039-48e7-b297-0c6088127ac0
+		summarizeBy: none
+		sourceColumn: is_upper_inclusive
+
+	column rationale
+		dataType: string
+		lineageTag: 601ffc66-221b-49b5-93ca-c5e033dc109e
+		summarizeBy: none
+		sourceColumn: rationale
+
+	column band_order
+		dataType: int64
+		isHidden
+		lineageTag: c5c2d09d-67fc-4894-8f28-e906387bb4ec
+		summarizeBy: none
+		sourceColumn: band_order
+
+	partition dim_discount_band = m
+		mode: import
+		source =
+				let Source = Csv.Document(File.Contents("C:\Users\a7mds\OneDrive - Mansoura University - Main\Desktop\commercial-sales-analytics\data\exports\powerbi\dim_discount_band.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"band_key", type text}, {"band_label", type text}, {"lower_bound", type number}, {"upper_bound", type number}, {"is_lower_inclusive", type logical}, {"is_upper_inclusive", type logical}, {"rationale", type text}}, "en-US"),
+				    Sorted = Table.AddIndexColumn(Types, "band_order", 0, 1, Int64.Type)
+				in Sorted
+
+	annotation PBI_ResultType = Table
+

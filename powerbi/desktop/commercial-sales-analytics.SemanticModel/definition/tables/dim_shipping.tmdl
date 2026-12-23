@@ -1,0 +1,49 @@
+table dim_shipping
+	lineageTag: 6661f23c-d900-4394-9d03-e4a7cdef0996
+
+	column ship_mode
+		dataType: string
+		lineageTag: ccfd0906-83e1-4825-b9a9-864a7b1bca8d
+		summarizeBy: none
+		sourceColumn: ship_mode
+
+	column service_rank
+		dataType: int64
+		lineageTag: 8835308b-6bf7-43aa-8b72-e1e64370c8a2
+		summarizeBy: none
+		sourceColumn: service_rank
+
+	column line_count
+		dataType: int64
+		lineageTag: 6ef2e8a7-9556-4759-b125-25b055b894c3
+		summarizeBy: none
+		sourceColumn: line_count
+
+	column avg_ship_days
+		dataType: double
+		lineageTag: 96668588-6dc1-445c-84dc-9a72271b84d9
+		summarizeBy: none
+		sourceColumn: avg_ship_days
+
+	column min_ship_days
+		dataType: int64
+		lineageTag: c6a94c9b-5bb7-4f73-85af-9877c7e7a4c6
+		summarizeBy: none
+		sourceColumn: min_ship_days
+
+	column max_ship_days
+		dataType: int64
+		lineageTag: 5519e5ab-8115-42ef-a048-14de66a8de0e
+		summarizeBy: none
+		sourceColumn: max_ship_days
+
+	partition dim_shipping = m
+		mode: import
+		source =
+				let Source = Csv.Document(File.Contents("C:\Users\a7mds\OneDrive - Mansoura University - Main\Desktop\commercial-sales-analytics\data\exports\powerbi\dim_shipping.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"ship_mode", type text}, {"service_rank", Int64.Type}, {"line_count", Int64.Type}, {"avg_ship_days", type number}, {"min_ship_days", Int64.Type}, {"max_ship_days", Int64.Type}}, "en-US")
+				in Types
+
+	annotation PBI_ResultType = Table
+

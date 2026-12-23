@@ -1,0 +1,123 @@
+table fact_sales
+	lineageTag: 9cc8b589-fecf-4fc9-9af8-2388cd6cb871
+
+	column order_line_id
+		dataType: int64
+		isHidden
+		lineageTag: 36862ac7-03b3-435c-84bd-a9edfbc38f34
+		summarizeBy: none
+		sourceColumn: order_line_id
+
+	column order_id
+		dataType: string
+		lineageTag: a53eab07-89b6-45d4-9125-08c172e361ba
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column order_date_key
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b072e04b-d75a-4888-a791-e6a3e938146b
+		summarizeBy: none
+		sourceColumn: order_date_key
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ship_date_key
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 4ac3cff8-ed5c-4dda-9a3e-43b5347be12f
+		summarizeBy: none
+		sourceColumn: ship_date_key
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column customer_id
+		dataType: string
+		lineageTag: 7238059c-17ce-4f70-9d49-4cd4276d18dd
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column product_id
+		dataType: string
+		lineageTag: 72ee98a1-84e9-48a0-ba88-5e52d7301c6a
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column geo_key
+		dataType: string
+		isHidden
+		lineageTag: 0833d7dc-73b6-47cf-9c1f-d4bc90c59978
+		summarizeBy: none
+		sourceColumn: geo_key
+
+	column ship_mode
+		dataType: string
+		lineageTag: 981d0b8f-4e7b-485f-a38c-f98751d776d9
+		summarizeBy: none
+		sourceColumn: ship_mode
+
+	column quantity
+		dataType: int64
+		lineageTag: 981deb2b-64b4-4a93-ac3f-091c6bc3171f
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column sales
+		dataType: double
+		lineageTag: 0390f6af-5754-4648-b42b-270bd5ec574f
+		summarizeBy: none
+		sourceColumn: sales
+
+	column discount
+		dataType: double
+		lineageTag: 0f512c78-f431-4717-97d1-1301391cb332
+		summarizeBy: none
+		sourceColumn: discount
+
+	column profit
+		dataType: double
+		lineageTag: 0248c10c-e212-4a65-a03d-c085dc11efcb
+		summarizeBy: none
+		sourceColumn: profit
+
+	column ship_days
+		dataType: int64
+		lineageTag: 2329d930-c755-4d01-bcef-24bdde0dbc11
+		summarizeBy: none
+		sourceColumn: ship_days
+
+	column is_discounted
+		dataType: boolean
+		lineageTag: 49fb78e6-862d-4aea-b9f8-e96fec2bd3d7
+		summarizeBy: none
+		sourceColumn: is_discounted
+
+	column discount_band
+		dataType: string
+		lineageTag: 2430d1b7-c2bf-49d2-baca-afa56658d6bd
+		summarizeBy: none
+		sourceColumn: discount_band
+
+	column line_profit_margin
+		dataType: double
+		lineageTag: 341c4519-8347-49fd-b4dc-7d34c437dd6f
+		summarizeBy: none
+		sourceColumn: line_profit_margin
+
+	column is_loss_line
+		dataType: boolean
+		lineageTag: b702c205-8c85-4ffa-9b6e-b36b6c8d0f40
+		summarizeBy: none
+		sourceColumn: is_loss_line
+
+	partition fact_sales = m
+		mode: import
+		source =
+				let Source = Csv.Document(File.Contents("C:\Users\a7mds\OneDrive - Mansoura University - Main\Desktop\commercial-sales-analytics\data\exports\powerbi\fact_sales.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"order_line_id", Int64.Type}, {"order_id", type text}, {"order_date_key", type date}, {"ship_date_key", type date}, {"customer_id", type text}, {"product_id", type text}, {"geo_key", type text}, {"ship_mode", type text}, {"quantity", Int64.Type}, {"sales", type number}, {"discount", type number}, {"profit", type number}, {"ship_days", Int64.Type}, {"is_discounted", type logical}, {"discount_band", type text}, {"line_profit_margin", type number}, {"is_loss_line", type logical}}, "en-US")
+				in Types
+
+	annotation PBI_ResultType = Table
+

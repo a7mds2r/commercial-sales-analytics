@@ -1,0 +1,13 @@
+# Dashboard configuration.
+# showSidebarNavigation = false keeps Streamlit's automatic multipage menu from adding a
+# second, duplicate navigation on top of the dashboard's own page list.
+[client]
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#2f6fb0"
+font = "sans serif"
+
+[server]
+headless = true

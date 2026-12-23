@@ -1,0 +1,5 @@
+﻿ship_mode,service_rank,line_count,avg_ship_days,min_ship_days,max_ship_days
+First Class,2,1538,2.18,1,4
+Second Class,3,1945,3.24,1,5
+Standard Class,4,5968,5.01,3,7
+Same Day,1,543,0.04,0,1

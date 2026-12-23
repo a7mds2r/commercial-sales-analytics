@@ -1,0 +1,120 @@
+table dim_date
+	lineageTag: 91c03c90-e757-4550-b388-9036516eb0aa
+	dataCategory: Time
+
+	column date_key
+		dataType: dateTime
+		isKey
+		formatString: Short Date
+		lineageTag: 22d8a480-2fe5-49d4-a280-52ff2499b2f3
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year
+		dataType: int64
+		lineageTag: edbc5396-a989-4197-aed2-ab89f30be818
+		summarizeBy: none
+		sourceColumn: year
+
+	column quarter
+		dataType: int64
+		lineageTag: 8755b11d-0541-49c9-a310-4f6602a279cf
+		summarizeBy: none
+		sourceColumn: quarter
+
+	column month
+		dataType: int64
+		lineageTag: 32d9e9fc-d292-4a9b-a45c-59cc31efda83
+		summarizeBy: none
+		sourceColumn: month
+
+	column month_name
+		dataType: string
+		lineageTag: 9097feb9-ca80-44f1-8c88-434cb296b538
+		summarizeBy: none
+		sourceColumn: month_name
+
+	column month_short
+		dataType: string
+		lineageTag: 6b87d643-a62c-4f11-9679-a82ceaac6318
+		summarizeBy: none
+		sourceColumn: month_short
+
+	column year_month
+		dataType: string
+		lineageTag: 03c19209-aa72-43a4-8c94-d69aebda67c3
+		summarizeBy: none
+		sourceColumn: year_month
+
+	column year_quarter
+		dataType: string
+		lineageTag: 28a829b9-3b45-486d-800e-efe2c99d8512
+		summarizeBy: none
+		sourceColumn: year_quarter
+
+	column day_of_month
+		dataType: int64
+		lineageTag: 64d6f7b3-611e-4f2e-b578-244629b4653c
+		summarizeBy: none
+		sourceColumn: day_of_month
+
+	column iso_day_of_week
+		dataType: int64
+		lineageTag: 58e85c18-47bf-4f7a-ad6b-da3cf373d566
+		summarizeBy: none
+		sourceColumn: iso_day_of_week
+
+	column day_name
+		dataType: string
+		lineageTag: e5f2d359-98a3-48db-8a2e-36bce897fe1e
+		summarizeBy: none
+		sourceColumn: day_name
+
+	column is_weekend
+		dataType: boolean
+		lineageTag: 5e587ccc-24b5-4d7f-a3ad-16b9c9b549dc
+		summarizeBy: none
+		sourceColumn: is_weekend
+
+	column iso_week
+		dataType: int64
+		lineageTag: ebc1938a-7d04-46b4-9865-1cc3ac673272
+		summarizeBy: none
+		sourceColumn: iso_week
+
+	column is_winter
+		dataType: boolean
+		lineageTag: e4450114-aadf-465a-a390-5fcd4db55808
+		summarizeBy: none
+		sourceColumn: is_winter
+
+	column is_spring
+		dataType: boolean
+		lineageTag: b4b22ea4-f496-43ba-bc9d-4f517cbc1910
+		summarizeBy: none
+		sourceColumn: is_spring
+
+	column is_summer
+		dataType: boolean
+		lineageTag: 95daa21c-5c02-4785-8f20-e5bafd7be6f1
+		summarizeBy: none
+		sourceColumn: is_summer
+
+	column is_autumn
+		dataType: boolean
+		lineageTag: 0582dfb3-7f59-4817-95bb-4b53838db47e
+		summarizeBy: none
+		sourceColumn: is_autumn
+
+	partition dim_date = m
+		mode: import
+		source =
+				let Source = Csv.Document(File.Contents("C:\Users\a7mds\OneDrive - Mansoura University - Main\Desktop\commercial-sales-analytics\data\exports\powerbi\dim_date.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"date_key", type date}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"month", Int64.Type}, {"month_name", type text}, {"month_short", type text}, {"year_month", type text}, {"year_quarter", type text}, {"day_of_month", Int64.Type}, {"iso_day_of_week", Int64.Type}, {"day_name", type text}, {"is_weekend", type logical}, {"iso_week", Int64.Type}, {"is_winter", type logical}, {"is_spring", type logical}, {"is_summer", type logical}, {"is_autumn", type logical}}, "en-US")
+				in Types
+
+	annotation PBI_ResultType = Table
+

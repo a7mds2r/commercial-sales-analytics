@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "commercial-sales-analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9435efaa-0cdd-4c74-bcb0-564688bc101a"
+  }
+}

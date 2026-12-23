@@ -1,0 +1,3 @@
+data/raw/*.csv -text
+*.pbix binary
+*.png binary

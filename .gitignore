@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data & database artefacts that are rebuilt by the pipeline
+database/*.duckdb
+database/*.duckdb.wal
+data/processed/*.parquet
+# Keep Power BI CSV exports for report refresh
+**/.pbi/
+*.pbix.tmp
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Notebook execution temp
+notebooks/.executed/

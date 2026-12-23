@@ -1,0 +1,55 @@
+table dim_geography
+	lineageTag: 145db080-fd51-44d1-a120-3ea08475c4dd
+
+	column geo_key
+		dataType: string
+		lineageTag: 81296561-1395-4761-a231-0dce95211a7c
+		summarizeBy: none
+		sourceColumn: geo_key
+
+	column geo_id
+		dataType: int64
+		lineageTag: 07f5a4bd-9ea0-4f18-84a0-f99e74c1a7d6
+		summarizeBy: none
+		sourceColumn: geo_id
+
+	column country
+		dataType: string
+		lineageTag: 32f81fb3-b090-4777-b899-65b75e1079a1
+		summarizeBy: none
+		sourceColumn: country
+
+	column region
+		dataType: string
+		lineageTag: debf24ec-208e-4037-a268-4762d4b4d05b
+		summarizeBy: none
+		sourceColumn: region
+
+	column state
+		dataType: string
+		lineageTag: 7ace2b79-1b39-45ce-b570-5f6035bdc6a2
+		summarizeBy: none
+		sourceColumn: state
+
+	column city
+		dataType: string
+		lineageTag: 6fcb12a1-db8c-4535-90d3-c8a5b61ae76a
+		summarizeBy: none
+		sourceColumn: city
+
+	column postal_code
+		dataType: string
+		lineageTag: 54055ca4-73e6-427b-9e0a-06458c05ba6d
+		summarizeBy: none
+		sourceColumn: postal_code
+
+	partition dim_geography = m
+		mode: import
+		source =
+				let Source = Csv.Document(File.Contents("C:\Users\a7mds\OneDrive - Mansoura University - Main\Desktop\commercial-sales-analytics\data\exports\powerbi\dim_geography.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"geo_key", type text}, {"geo_id", Int64.Type}, {"country", type text}, {"region", type text}, {"state", type text}, {"city", type text}, {"postal_code", type text}}, "en-US")
+				in Types
+
+	annotation PBI_ResultType = Table
+
