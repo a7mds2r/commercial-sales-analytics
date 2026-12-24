@@ -1,5 +1,7 @@
 # Commercial Sales & Profitability Analytics
 
+![Executive overview dashboard](assets/dashboard_screenshots/01_executive_overview.png)
+
 An end-to-end, SQL-first data analyst portfolio project: from a raw retail order file to a validated
 warehouse, eight executed notebooks, an interactive dashboard, a Power BI specification and a findings
 report in which every number is traceable to a named SQL view.
